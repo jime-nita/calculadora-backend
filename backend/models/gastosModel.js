@@ -10,7 +10,7 @@ const gastosSchema = mongoose.Schema({
         required: [true, "Por favor teclea el importe del gasto"]
     },
 }, {
-    timestamp: true
+    timestamps: true
 })
 
 module.exports = mongoose.model('Gasto', gastosSchema)

@@ -19,6 +19,7 @@ app.use(cors())
 app.use(express.json())
 app.use('/api/gastos', require('./routes/gastosRoutes'))
 
+app.get('/', (req, res) => res.json({ mensaje: 'API Calculadora - versión 1' }))
 app.use(errorHandler)
 
 app.listen(port, ()=> console.log(`Servidor iniciado en el puerto ${port}`))
